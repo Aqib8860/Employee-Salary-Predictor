@@ -22,11 +22,32 @@ A Machine Learning project built using Python and Scikit-Learn that predicts emp
 
 ---
 
-## How to Run
+## Project Structure
+
+```text
+employee-salary-predictor/
+│
+├── data/
+├── images/
+│   └── output.jpeg
+├── src/
+│   └── main.py
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+---
+
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
+
+---
+
+## Run
 
 ```bash
 python src/main.py
@@ -36,15 +57,13 @@ python src/main.py
 
 ## Sample Output
 
-```
-Model Evaluation
+![Project Output](images/output.jpeg)
 
-Mean Absolute Error: 0.44
+---
 
-New Employee
+## Future Improvements
 
-Experience : 12 Years
-Age : 38 Years
-
-Predicted Salary : 19.82 LPA
-```
+- Better dataset
+- More ML algorithms
+- FastAPI API
+- Web Interface
